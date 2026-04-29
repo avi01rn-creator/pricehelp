@@ -1,0 +1,17 @@
+Market Snapshot (6 Guests)
+Core comps: 0 (low)
+Functional comps: 0
+Market comps: 1
+Priced listings usable: 21
+Vacancy pressure: high
+Booking velocity: fast
+Airbnb avg: ¥43,431 (12/12 priced)
+Booking avg: ¥14,973 (4/27 priced)
+Agoda avg: ¥6,788 (5/66 priced)
+Floor: ¥22,972
+Ceiling: ¥22,972
+Trend: Stable ➡️
+Suggested: ¥20,675 – ¥25,269
+Confidence: Low
+Reason:
+Falling back to market floor + 1000 because comparable depth is limited. Last-minute vacancy adjustment applied.

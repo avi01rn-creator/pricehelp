@@ -1,0 +1,26 @@
+[
+  {
+    "guest_group": 6,
+    "capacity_band": "5-6 guests",
+    "listing_count": 22,
+    "comparable_count": 0,
+    "priced_listing_count": 4,
+    "confidence_label": "low",
+    "confidence_score": 0.0,
+    "median_price": null,
+    "average_price": null,
+    "min_price": null,
+    "max_price": null,
+    "suggested_floor": null,
+    "suggested_target": null,
+    "suggested_ceiling": null,
+    "action": "gather more data",
+    "notes": "No priced comparable listings were found, so this report is not strong enough for pricing changes.",
+    "research_summary": [
+      "22 listings discovered",
+      "4 listings with price data",
+      "0 priced comparable listings used"
+    ],
+    "top_competitors": []
+  }
+]

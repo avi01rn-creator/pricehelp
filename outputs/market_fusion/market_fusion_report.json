@@ -1,0 +1,2473 @@
+{
+  "input": {
+    "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+    "checkin": "2026-04-29",
+    "checkout": "2026-04-30",
+    "guests": 6,
+    "target_property_type": "apartment",
+    "base_price": 12000.0,
+    "max_pages": 2,
+    "booked": false,
+    "headless": true,
+    "timeout_ms": 45000,
+    "output_dir": "outputs/market_fusion",
+    "detail_enrichment_limit": 12,
+    "geocode_limit": 20,
+    "total_units": 7,
+    "empty_units": 5,
+    "recent_bookings_7d": 25,
+    "beds24_token": "GAWizEq3qOtKaTHIHH4KAt41sT7yzzL2jpYYJQ3wXkB7mMQlhmKb1tocV8PRJWE6KVQgY9TZYdYIImeNICbbgUhX73BQ4mDSeZOB9ZMXnCsyzg1HwPp8QL1NNREexkk7yBm3jxS1k6MNLCT7dzrDb/Vhdx7o8+3XaRHGT+qa4p4=",
+    "beds24_property_ids": [
+      "184937"
+    ],
+    "beds24_base_url": "https://beds24.com/api/v2",
+    "beds24_room_ids": null
+  },
+  "pricing": {
+    "suggested_price": 22972,
+    "confidence": "low",
+    "range": [
+      20675,
+      25269
+    ],
+    "reason": "Falling back to market floor + 1000 because comparable depth is limited. Last-minute vacancy adjustment applied.",
+    "vacancy_pressure": "high",
+    "booking_velocity": "fast"
+  },
+  "market": {
+    "core": 0,
+    "functional": 0,
+    "market": 1,
+    "priced_core": 0,
+    "priced_functional": 0,
+    "priced_market": 1,
+    "priced_total": 21,
+    "floor": 22972.0,
+    "ceiling": 22972.0,
+    "core_median": null,
+    "functional_median": null
+  },
+  "ota_breakdown": {
+    "airbnb_avg": 43431.17,
+    "booking_avg": 14973.0,
+    "agoda_avg": 6788.0,
+    "trip_avg": null,
+    "airbnb_count": 12,
+    "booking_count": 27,
+    "agoda_count": 66,
+    "trip_count": 2,
+    "airbnb_priced_count": 12,
+    "booking_priced_count": 4,
+    "agoda_priced_count": 5,
+    "trip_priced_count": 0
+  },
+  "google_signals": {
+    "trend": "stable",
+    "score": 0,
+    "keywords": [
+      "1-1-30 Sakuragawa, Naniwa-ku, Osaka hotel",
+      "1-1-30 Sakuragawa, Naniwa-ku, Osaka airbnb",
+      "1-1-30 Sakuragawa, Naniwa-ku, Osaka accommodation"
+    ],
+    "maps_results": []
+  },
+  "beds24": {
+    "total_units": 7,
+    "empty_units": 5,
+    "recent_bookings_7d": 25,
+    "occupancy_ratio": 0.2857,
+    "property_count": 0,
+    "room_count": 7,
+    "availability_confident": true,
+    "scope_label": "6-guest room group"
+  },
+  "listings": [
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/839348188748003979?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3Jr7TDlHAhdwsZ9&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Superhost Superhost Apartment in Naniwa Ward .,.COPO-Hara.83/Chic/Airy/TopTier Apt/NAMBA 1 bedroom 1 bedroom 3 double beds , · 3 double beds 1 bath , · 1 bath ¥ 12,499 Show price breakdown for 1 night ¥ 12,499 for 1 night 4.86 out of 5 average rating, 195 reviews 4.86 (195)",
+      "price": 12499.0,
+      "rating": 83.0,
+      "reviews": 83,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/839348188748003979?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3Jr7TDlHAhdwsZ9&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.1423948220064725,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1504234294920113451?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3lv60CdN7o3OLwg&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Top guest favorite Guest favorite Apartment in Osaka 桜川 Hotel Namba 206 2 bedrooms 2 bedrooms 3 beds , · 3 beds 1 bath , · 1 bath ¥ 40,620 ¥ 11,500 Show price breakdown for 1 night 4.93 out of 5 average rating, 57 reviews 4.93 (57)",
+      "price": 40620.0,
+      "rating": 206.0,
+      "reviews": 206,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1504234294920113451?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3lv60CdN7o3OLwg&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.06766917293233082,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/801228951247147000?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3-AQ6LHrH3vbz0e&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Superhost Superhost Apartment in Naniwa Ward .CUP/hara73/3mins-JR Namba/Dotombori 10mins/55sq 2 bedrooms 2 bedrooms 6 beds , · 6 beds 1 bath , · 1 bath ¥ 15,499 Show price breakdown for 1 night ¥ 15,499 for 1 night 4.82 out of 5 average rating, 205 reviews 4.82 (205)",
+      "price": 15499.0,
+      "rating": 73.0,
+      "reviews": 73,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/801228951247147000?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3-AQ6LHrH3vbz0e&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.13245033112582782,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1233661165408995193?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3KDKB0GcN9H8dDE&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Apartment in Naniwa Ward Namba West 3-4-2 3 Bedroom \"Kyocera Dome, Sakuragawa Station 2 min walk, Shinsaibashi, Namba walking circle\" nearby bustling area, Chinese available 3 bedrooms 3 bedrooms 5 beds , · 5 beds 1 bath , · 1 bath ¥ 16,160 Show price breakdown for 1 night ¥ 16,160 for 1 night 4.81 out of 5 average rating, 16 reviews 4.81 (16)",
+      "price": 16160.0,
+      "rating": 3.0,
+      "reviews": 3,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1233661165408995193?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3KDKB0GcN9H8dDE&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.1368421052631579,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1570703662651110979?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3D-W_L_UYINqFwW&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Superhost Superhost Apartment in Osaka ！USJ 16ppl, 4 toilets/ 2 baths, 4BR Apt 4 bedrooms 4 bedrooms 8 double beds , · 8 double beds 4 baths , · 4 baths ¥ 15,000 Show price breakdown for 1 night ¥ 15,000 for 1 night 5.0 out of 5 average rating, 5 reviews 5.0 (5)",
+      "price": 15000.0,
+      "rating": 16.0,
+      "reviews": 16,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1570703662651110979?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3D-W_L_UYINqFwW&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.08754208754208755,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/664969627638016331?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3IrZ9WYobkNiPLg&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Superhost Superhost Vacation home in Nishinari Ward 茶道の宿【庭付の半露天風呂あり】専用駐車場付き、関西国際空港へ直結、電車で難波まで2駅5分だけ 4 bedrooms 4 bedrooms 6 beds , · 6 beds 2 baths , · 2 baths ¥ 130,725 ¥ 40,500 Show price breakdown for 1 night 4.86 out of 5 average rating, 132 reviews 4.86 (132)",
+      "price": 130725.0,
+      "rating": 2.0,
+      "reviews": 2,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/664969627638016331?adults=6&check_in=2026-04-29&check_out=2026-04-30&search_mode=regular_search&source_impression_id=p3_1777465473_P3IrZ9WYobkNiPLg&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.10702341137123746,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1435821293442967929?adults=6&check_in=2026-04-30&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3EpRNA_RX4Az7WA&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Apr 30 to May 1 Apr 30 – May 1 Place to stay in Osaka Lucky NAMBA Minami - Namba Station, Daikoku Station, Dotonbori/Shinsaibashi 12 minutes, 7 people 1 bedroom 1 bedroom 4 beds , · 4 beds 1 bath , · 1 bath ¥ 16,032 ¥ 10,000 Show price breakdown for 1 night 4.92 out of 5 average rating, 37 reviews 4.92 (37)",
+      "price": 16032.0,
+      "rating": 30.0,
+      "reviews": 30,
+      "capacity": null,
+      "property_type": "apr 30 to may 1 apr 30 – may 1 place to stay in osaka lucky namba minami - namba station, daikoku station, dotonbori/shinsaibashi 12 minutes, 7 people 1 bedroom 1 bedroom 4 beds , · 4 beds 1 bath , · 1 bath ¥ 16,032 ¥ 10,000 show price breakdown for 1 night 4.92 out of 5 average rating, 37 reviews 4.92 (37)",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1435821293442967929?adults=6&check_in=2026-04-30&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3EpRNA_RX4Az7WA&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.06997084548104957,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1494071789520955901?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3pOvAWcYERGlnqn&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Apr 29 to May 1 Apr 29 – May 1 Apartment in Osaka Clean, newly renovated accommodation that can be moved directly to Umeda, Shinsaibashi!Spacious space! Up to 8-10 people, dryer 1 bedroom 1 bedroom 4 beds , · 4 beds No bathroom , · No bathroom ¥ 46,671 ¥ 19,628 Show price breakdown for 2 nights 4.88 out of 5 average rating, 32 reviews 4.88 (32)",
+      "price": 46671.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1494071789520955901?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3pOvAWcYERGlnqn&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.05774278215223097,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1223633387619824669?adults=6&check_in=2026-04-30&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3xmFcenc0TBpaMR&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Apr 30 to May 1 Apr 30 – May 1 Apartment in Naniwa Ward Lucky Namba - Namba Station 7 minutes, Dotonbori/Shinsaibashi 16 minutes, 4 people 1 bedroom 1 bedroom 3 beds , · 3 beds 1 bath , · 1 bath ¥ 20,004 ¥ 10,000 Show price breakdown for 1 night 4.9 out of 5 average rating, 21 reviews 4.9 (21)",
+      "price": 20004.0,
+      "rating": 30.0,
+      "reviews": 30,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1223633387619824669?adults=6&check_in=2026-04-30&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3xmFcenc0TBpaMR&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.1276595744680851,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1273600091343987866?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3rQjUSxlmWxMPsi&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Apr 29 to May 1 Apr 29 – May 1 Apartment in Naniwa Ward 68㎡/Family Room/KIX Direct/Namba/4min/subway/USJ 2 bedrooms 2 bedrooms 7 beds , · 7 beds 1 bath , · 1 bath ¥ 84,805 ¥ 57,200 Show price breakdown for 2 nights 4.91 out of 5 average rating, 752 reviews 4.91 (752)",
+      "price": 84805.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": null,
+      "property_type": "apartment",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1273600091343987866?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3rQjUSxlmWxMPsi&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.13245033112582782,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1520901859190780092?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P35c6mJ-gyY_5gNj&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Apr 29 to May 1 Apr 29 – May 1 Place to stay in Osaka Nambaminami 2 / 4 Beds /7P/KIX/Namba Dotonbori KIX 2 bedrooms 2 bedrooms 4 beds , · 4 beds 1 bath , · 1 bath ¥ 58,697 ¥ 29,080 Show price breakdown for 2 nights 4.93 out of 5 average rating, 370 reviews 4.93 (370)",
+      "price": 58697.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": null,
+      "property_type": "apr 29 to may 1 apr 29 – may 1 place to stay in osaka nambaminami 2 / 4 beds /7p/kix/namba dotonbori kix 2 bedrooms 2 bedrooms 4 beds , · 4 beds 1 bath , · 1 bath ¥ 58,697 ¥ 29,080 show price breakdown for 2 nights 4.93 out of 5 average rating, 370 reviews 4.93 (370)",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1520901859190780092?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P35c6mJ-gyY_5gNj&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.08609271523178808,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "airbnb",
+      "id": "https://www.airbnb.com/rooms/1390896999291942487?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3N8aEkcqSxnrvN6&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "title": "Apr 29 to May 1 Apr 29 – May 1 Villa in Osaka 120㎡/Family Room/KIX/Tennoji/subway/USJ 5 bedrooms 5 bedrooms 10 double beds , · 10 double beds 1 bath , · 1 bath ¥ 64,462 ¥ 27,456 Show price breakdown for 2 nights 4.95 out of 5 average rating, 130 reviews 4.95 (130)",
+      "price": 64462.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": null,
+      "property_type": "apr 29 to may 1 apr 29 – may 1 villa in osaka 120㎡/family room/kix/tennoji/subway/usj 5 bedrooms 5 bedrooms 10 double beds , · 10 double beds 1 bath , · 1 bath ¥ 64,462 ¥ 27,456 show price breakdown for 2 nights 4.95 out of 5 average rating, 130 reviews 4.95 (130)",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.airbnb.com/rooms/1390896999291942487?adults=6&check_in=2026-04-29&check_out=2026-05-01&search_mode=regular_search&children=0&infants=0&pets=0&source_impression_id=p3_1777465473_P3N8aEkcqSxnrvN6&previous_page_section_name=1000&federated_search_id=aa19d74e-fad4-4faa-85bc-652db979ea2e",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.07357859531772576,
+      "metadata": {
+        "sources": [
+          "airbnb"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/xs44-xross-stay-juso4.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&soh=1&from=searchresults#no_availability_msg",
+      "title": "booking listing 1",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/xs44-xross-stay-juso4.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&soh=1&from=searchresults#no_availability_msg",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.07692307692307693,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/xs44-xross-stay-juso4.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&soh=1&from=searchresults&map=1",
+      "title": "Yodogawa Ward, Osaka (Shin-Osaka, Esaka, Juso)Show on map",
+      "price": 22972.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": 6,
+      "property_type": "yodogawa ward, osaka (shin-osaka, esaka, juso)show on map",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/xs44-xross-stay-juso4.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&soh=1&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": "market",
+      "distance_km": 0.0,
+      "similarity_score": 0.30434782608695654,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "detail_enriched": true,
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/takarazuka-washington.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&highlighted_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&matching_block_id=30727910_195424839_0_2_0&sr_pri_blocks=30727910_195424839_0_2_0__1430000%2C30727910_195424839_0_2_0__1430000%2C30727902_195424839_0_2_0__1430000&from=searchresults",
+      "title": "booking listing 6",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/takarazuka-washington.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&highlighted_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&matching_block_id=30727910_195424839_0_2_0&sr_pri_blocks=30727910_195424839_0_2_0__1430000%2C30727910_195424839_0_2_0__1430000%2C30727902_195424839_0_2_0__1430000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.07692307692307693,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/takarazuka-washington.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&highlighted_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&matching_block_id=30727910_195424839_0_2_0&sr_pri_blocks=30727910_195424839_0_2_0__1430000%2C30727910_195424839_0_2_0__1430000%2C30727902_195424839_0_2_0__1430000&from=searchresults&map=1",
+      "title": "Takarazuka Onsen, Takarazuka (Takarazuka Onsen)Show on map",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "takarazuka onsen, takarazuka (takarazuka onsen)show on map",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/takarazuka-washington.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&highlighted_blocks=30727910_195424839_0_2_0%2C30727910_195424839_0_2_0%2C30727902_195424839_0_2_0&matching_block_id=30727910_195424839_0_2_0&sr_pri_blocks=30727910_195424839_0_2_0__1430000%2C30727910_195424839_0_2_0__1430000%2C30727902_195424839_0_2_0__1430000&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.06451612903225806,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/hoteruhiyuitutojia-zi-yuan.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&highlighted_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&matching_block_id=254122615_143707607_0_2_0&sr_pri_blocks=254122615_143707607_0_2_0__1560000%2C254122615_143707607_0_2_0__1560000&from_sustainable_property_sr=1&from=searchresults",
+      "title": "booking listing 11",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/hoteruhiyuitutojia-zi-yuan.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&highlighted_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&matching_block_id=254122615_143707607_0_2_0&sr_pri_blocks=254122615_143707607_0_2_0__1560000%2C254122615_143707607_0_2_0__1560000&from_sustainable_property_sr=1&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/hoteruhiyuitutojia-zi-yuan.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&highlighted_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&matching_block_id=254122615_143707607_0_2_0&sr_pri_blocks=254122615_143707607_0_2_0__1560000%2C254122615_143707607_0_2_0__1560000&from_sustainable_property_sr=1&from=searchresults&map=1",
+      "title": "NishinomiyaShow on map",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "nishinomiyashow on map",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/hoteruhiyuitutojia-zi-yuan.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&highlighted_blocks=254122615_143707607_0_2_0%2C254122615_143707607_0_2_0&matching_block_id=254122615_143707607_0_2_0&sr_pri_blocks=254122615_143707607_0_2_0__1560000%2C254122615_143707607_0_2_0__1560000&from_sustainable_property_sr=1&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.21052631578947367,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/toyoko-inn-nara-oji-eki-minami-guchi.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&highlighted_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&matching_block_id=794936803_339587257_0_1_0&sr_pri_blocks=794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000&from=searchresults",
+      "title": "booking listing 16",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-nara-oji-eki-minami-guchi.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&highlighted_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&matching_block_id=794936803_339587257_0_1_0&sr_pri_blocks=794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/toyoko-inn-nara-oji-eki-minami-guchi.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&highlighted_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&matching_block_id=794936803_339587257_0_1_0&sr_pri_blocks=794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000&from=searchresults&map=1",
+      "title": "OjiShow on map",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "ojishow on map",
+      "lat": 34.6659093,
+      "lng": 135.4846056,
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-nara-oji-eki-minami-guchi.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&highlighted_blocks=794936803_339587257_0_1_0%2C794936803_339587257_0_1_0%2C794936803_339587257_0_1_0&matching_block_id=794936803_339587257_0_1_0&sr_pri_blocks=794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000%2C794936803_339587257_0_1_0__1470000&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": 0.0,
+      "similarity_score": 0.20408163265306123,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "geocoded": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/toyoko-inn-osaka-itami-airport.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=5&hapos=5&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&highlighted_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&matching_block_id=710579304_401664641_0_1_0&sr_pri_blocks=710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795&from=searchresults",
+      "title": "booking listing 21",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-osaka-itami-airport.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=5&hapos=5&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&highlighted_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&matching_block_id=710579304_401664641_0_1_0&sr_pri_blocks=710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/toyoko-inn-osaka-itami-airport.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=5&hapos=5&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&highlighted_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&matching_block_id=710579304_401664641_0_1_0&sr_pri_blocks=710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795&from=searchresults&map=1",
+      "title": "ToyonakaShow on map",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "toyonakashow on map",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-osaka-itami-airport.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=5&hapos=5&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&highlighted_blocks=710579304_401664641_0_1_0%2C710579304_401664641_0_1_0%2C710579304_401664641_0_1_0&matching_block_id=710579304_401664641_0_1_0&sr_pri_blocks=710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795%2C710579304_401664641_0_1_0__1005795&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.14814814814814814,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/asgard.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&highlighted_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&matching_block_id=984434601_370856824_1_1_0&sr_pri_blocks=984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434603_370856824_2_1_0__1421200&from=searchresults",
+      "title": "booking listing 26",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/asgard.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&highlighted_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&matching_block_id=984434601_370856824_1_1_0&sr_pri_blocks=984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434603_370856824_2_1_0__1421200&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/asgard.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&highlighted_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&matching_block_id=984434601_370856824_1_1_0&sr_pri_blocks=984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434603_370856824_2_1_0__1421200&from=searchresults&map=1",
+      "title": "HirakataShow on map",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "hirakatashow on map",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/asgard.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&highlighted_blocks=984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434601_370856824_1_1_0%2C984434603_370856824_2_1_0&matching_block_id=984434601_370856824_1_1_0&sr_pri_blocks=984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434601_370856824_1_1_0__710600%2C984434603_370856824_2_1_0__1421200&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.14814814814814814,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/hotel-ritz-koshien.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=7&hapos=7&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=152664403_95623669_3_2_0%2C152664403_95623669_3_2_0&highlighted_blocks=152664403_95623669_3_2_0%2C152664403_95623669_3_2_0&matching_block_id=152664403_95623669_3_2_0&sr_pri_blocks=152664403_95623669_3_2_0__1593000%2C152664403_95623669_3_2_0__1593000&from=searchresults",
+      "title": "booking listing 31",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/hotel-ritz-koshien.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=7&hapos=7&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=152664403_95623669_3_2_0%2C152664403_95623669_3_2_0&highlighted_blocks=152664403_95623669_3_2_0%2C152664403_95623669_3_2_0&matching_block_id=152664403_95623669_3_2_0&sr_pri_blocks=152664403_95623669_3_2_0__1593000%2C152664403_95623669_3_2_0__1593000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/toyoko-inn-sakai-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&highlighted_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&matching_block_id=1310982506_403881052_0_1_0&sr_pri_blocks=1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500&from=searchresults",
+      "title": "booking listing 36",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-sakai-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&highlighted_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&matching_block_id=1310982506_403881052_0_1_0&sr_pri_blocks=1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/toyoko-inn-sakai-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&highlighted_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&matching_block_id=1310982506_403881052_0_1_0&sr_pri_blocks=1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500&from=searchresults&map=1",
+      "title": "SakaiShow on map",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "sakaishow on map",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/toyoko-inn-sakai-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&highlighted_blocks=1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0%2C1310982506_403881052_0_1_0&matching_block_id=1310982506_403881052_0_1_0&sr_pri_blocks=1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500%2C1310982506_403881052_0_1_0__976500&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/y-39-s-hanshin-amagasaki-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&highlighted_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&matching_block_id=236142705_376025223_2_2_0&sr_pri_blocks=236142705_376025223_2_2_0__750672%2C236142706_376025223_4_2_0__2118792&from=searchresults",
+      "title": "booking listing 42",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/y-39-s-hanshin-amagasaki-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&highlighted_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&matching_block_id=236142705_376025223_2_2_0&sr_pri_blocks=236142705_376025223_2_2_0__750672%2C236142706_376025223_4_2_0__2118792&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/y-39-s-hanshin-amagasaki-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&highlighted_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&matching_block_id=236142705_376025223_2_2_0&sr_pri_blocks=236142705_376025223_2_2_0__750672%2C236142706_376025223_4_2_0__2118792&from=searchresults&map=1",
+      "title": "AmagasakiShow on map",
+      "price": 1300.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": null,
+      "property_type": "amagasakishow on map",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/y-39-s-hanshin-amagasaki-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&highlighted_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&matching_block_id=236142705_376025223_2_2_0&sr_pri_blocks=236142705_376025223_2_2_0__750672%2C236142706_376025223_4_2_0__2118792&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.2909090909090909,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/new-commander.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&highlighted_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&matching_block_id=36768006_190257933_0_2_0&sr_pri_blocks=36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000&from=searchresults",
+      "title": "booking listing 47",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/new-commander.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&highlighted_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&matching_block_id=36768006_190257933_0_2_0&sr_pri_blocks=36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/new-commander.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&highlighted_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&matching_block_id=36768006_190257933_0_2_0&sr_pri_blocks=36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000&from=searchresults&map=1",
+      "title": "NeyagawaShow on map",
+      "price": 1300.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": null,
+      "property_type": "neyagawashow on map",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/new-commander.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465396&all_sr_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&highlighted_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&matching_block_id=36768006_190257933_0_2_0&sr_pri_blocks=36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.3333333333333333,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/ramadaankoruuindamuni-qi.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=11&hapos=11&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=993859305_409275963_0_2_0%2C993859305_409275963_0_2_0%2C993859309_409275963_0_2_0&highlighted_blocks=993859305_409275963_0_2_0%2C993859305_409275963_0_2_0%2C993859309_409275963_0_2_0&matching_block_id=993859305_409275963_0_2_0&sr_pri_blocks=993859305_409275963_0_2_0__850000%2C993859305_409275963_0_2_0__850000%2C993859309_409275963_0_2_0__950000&from=searchresults",
+      "title": "booking listing 52",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/ramadaankoruuindamuni-qi.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=11&hapos=11&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=993859305_409275963_0_2_0%2C993859305_409275963_0_2_0%2C993859309_409275963_0_2_0&highlighted_blocks=993859305_409275963_0_2_0%2C993859305_409275963_0_2_0%2C993859309_409275963_0_2_0&matching_block_id=993859305_409275963_0_2_0&sr_pri_blocks=993859305_409275963_0_2_0__850000%2C993859305_409275963_0_2_0__850000%2C993859309_409275963_0_2_0__950000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/y-39-s-hanshin-amagasaki-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&highlighted_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&matching_block_id=236142705_376025223_2_2_0&sr_pri_blocks=236142705_376025223_2_2_0__750672%2C236142706_376025223_4_2_0__2118792&from=searchresults",
+      "title": "Scored 8.2 8.2 Very Good 1,775 reviews",
+      "price": null,
+      "rating": 8.2,
+      "reviews": 8,
+      "capacity": null,
+      "property_type": "scored 8.2 8.2 very good 1,775 reviews",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/y-39-s-hanshin-amagasaki-ekimae.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=9&hapos=9&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&highlighted_blocks=236142705_376025223_2_2_0%2C236142706_376025223_4_2_0&matching_block_id=236142705_376025223_2_2_0&sr_pri_blocks=236142705_376025223_2_2_0__750672%2C236142706_376025223_4_2_0__2118792&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.0821917808219178,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/new-commander.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&highlighted_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&matching_block_id=36768006_190257933_0_2_0&sr_pri_blocks=36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000&from=searchresults",
+      "title": "booking listing 60",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/new-commander.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=10&hapos=10&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&highlighted_blocks=36768006_190257933_0_2_0%2C36768006_190257933_0_2_0%2C36768006_190257933_0_2_0&matching_block_id=36768006_190257933_0_2_0&sr_pri_blocks=36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000%2C36768006_190257933_0_2_0__1100000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/gurinritutihoteruda-ban-kong-gang-qian.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=12&hapos=12&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&highlighted_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&matching_block_id=910971010_391935384_4_2_0&sr_pri_blocks=910971010_391935384_4_2_0__2068000%2C910971003_391935384_2_2_0__1199000&from=searchresults",
+      "title": "booking listing 70",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/gurinritutihoteruda-ban-kong-gang-qian.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=12&hapos=12&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&highlighted_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&matching_block_id=910971010_391935384_4_2_0&sr_pri_blocks=910971010_391935384_4_2_0__2068000%2C910971003_391935384_2_2_0__1199000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/gurinritutihoteruda-ban-kong-gang-qian.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=12&hapos=12&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&highlighted_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&matching_block_id=910971010_391935384_4_2_0&sr_pri_blocks=910971010_391935384_4_2_0__2068000%2C910971003_391935384_2_2_0__1199000&from=searchresults&map=1",
+      "title": "IkedaShow on map",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "ikedashow on map",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/gurinritutihoteruda-ban-kong-gang-qian.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=12&hapos=12&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&highlighted_blocks=910971010_391935384_4_2_0%2C910971003_391935384_2_2_0&matching_block_id=910971010_391935384_4_2_0&sr_pri_blocks=910971010_391935384_4_2_0__2068000%2C910971003_391935384_2_2_0__1199000&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.19607843137254902,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/sari-resort-daito-adult-only.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=13&hapos=13&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&highlighted_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&matching_block_id=322660301_114552603_2_0_0&sr_pri_blocks=322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000&from=searchresults",
+      "title": "booking listing 75",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/sari-resort-daito-adult-only.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=13&hapos=13&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&highlighted_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&matching_block_id=322660301_114552603_2_0_0&sr_pri_blocks=322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/sari-resort-daito-adult-only.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=13&hapos=13&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&highlighted_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&matching_block_id=322660301_114552603_2_0_0&sr_pri_blocks=322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000&from=searchresults&map=1",
+      "title": "DaitōShow on map",
+      "price": 34320.0,
+      "rating": 29.0,
+      "reviews": 29,
+      "capacity": null,
+      "property_type": "daitōshow on map",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/sari-resort-daito-adult-only.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=13&hapos=13&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&highlighted_blocks=322660301_114552603_2_0_0%2C322660301_114552603_2_0_0%2C322660301_114552603_2_0_0&matching_block_id=322660301_114552603_2_0_0&sr_pri_blocks=322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000%2C322660301_114552603_2_0_0__1144000&from=searchresults&map=1",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.23529411764705882,
+      "metadata": {
+        "sources": [
+          "booking"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "booking",
+      "id": "https://www.booking.com/hotel/jp/agora-regency-sakai.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=14&hapos=14&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=43537121_91697983_2_2_0%2C43537121_91697983_2_2_0%2C43537121_91697983_2_2_0&highlighted_blocks=43537121_91697983_2_2_0%2C43537121_91697983_2_2_0%2C43537121_91697983_2_2_0&matching_block_id=43537121_91697983_2_2_0&sr_pri_blocks=43537121_91697983_2_2_0__1170000%2C43537121_91697983_2_2_0__1170000%2C43537121_91697983_2_2_0__1170000&from=searchresults",
+      "title": "booking listing 80",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.booking.com/hotel/jp/agora-regency-sakai.html?aid=304142&label=gen173nr-10CAQoggJCKnNlYXJjaF8xLTEtMzAgc2FrdXJhZ2F3YSwgbmFuaXdhLWt1LCBvc2FrYUgzWARodYgBAZgBM7gBB8gBDNgBA-gBAfgBAYgCAagCAbgCs_DHzwbAAgHSAiQzNmI3MjMzNS0yMmVlLTRlM2YtOWE1ZC01ZTljMDQwMzM5YTHYAgHgAgE&ucfs=1&arphpl=1&checkin=2026-04-29&checkout=2026-04-30&group_adults=6&req_adults=6&no_rooms=1&group_children=0&req_children=0&hpos=14&hapos=14&sr_order=popularity&srpvid=793c5719bdb60a06&srepoch=1777465479&all_sr_blocks=43537121_91697983_2_2_0%2C43537121_91697983_2_2_0%2C43537121_91697983_2_2_0&highlighted_blocks=43537121_91697983_2_2_0%2C43537121_91697983_2_2_0%2C43537121_91697983_2_2_0&matching_block_id=43537121_91697983_2_2_0&sr_pri_blocks=43537121_91697983_2_2_0__1170000%2C43537121_91697983_2_2_0__1170000%2C43537121_91697983_2_2_0__1170000&from=searchresults",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.07547169811320754,
+      "metadata": {
+        "sources": [
+          "booking"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/",
+      "title": "agoda listing 1",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.16,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/packages",
+      "title": "Flight + Hotel",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "hotel",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/packages",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.12244897959183673,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/activities",
+      "title": "Attractions",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "attractions",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/activities",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.2608695652173913,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/deals",
+      "title": "Coupons & Deals",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "coupons & deals",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/deals",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.12,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/clickouts/esim?source=desktop&medium=-1&campaign=header_esim_link&currency=JPY",
+      "title": "eSIM",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "esim",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/clickouts/esim?source=desktop&medium=-1&campaign=header_esim_link&currency=JPY",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.10256410256410256,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/travel-guides",
+      "title": "Travel Guides",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "travel guides",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/travel-guides",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.20833333333333334,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/traveltips/",
+      "title": "Travel Itineraries",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "travel itineraries",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/traveltips/",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.22641509433962265,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/tokyo-jp.html",
+      "title": "Tokyo 12,486 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "tokyo 12,486 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/tokyo-jp.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.0967741935483871,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/kyoto-jp.html",
+      "title": "Kyoto 6,987 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "kyoto 6,987 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/kyoto-jp.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.13114754098360656,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/fukuoka-jp.html",
+      "title": "Fukuoka 2,181 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "fukuoka 2,181 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/fukuoka-jp.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.15873015873015872,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/okinawa-main-island-jp.html",
+      "title": "Okinawa Main island 5,564 accommodations",
+      "price": 4797.0,
+      "rating": 2.0,
+      "reviews": 2,
+      "capacity": null,
+      "property_type": "okinawa main island 5,564 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/okinawa-main-island-jp.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.29333333333333333,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/sapporo-jp.html",
+      "title": "Sapporo 2,640 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "sapporo 2,640 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/sapporo-jp.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.15873015873015872,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/nagoya-jp.html",
+      "title": "Nagoya 1,183 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "nagoya 1,183 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/nagoya-jp.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.16129032258064516,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/yokohama-jp.html",
+      "title": "Yokohama 674 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "yokohama 674 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/yokohama-jp.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.0967741935483871,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/deals?cid=1916891",
+      "title": "agoda listing 17",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/deals?cid=1916891",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/AGPGlobal?cid=1957727",
+      "title": "agoda listing 18",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/AGPGlobal?cid=1957727",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/SuperWednesday?cid=1901260",
+      "title": "agoda listing 19",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/SuperWednesday?cid=1901260",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/PayDaySale?cid=1901285",
+      "title": "agoda listing 20",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/PayDaySale?cid=1901285",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/DoubleDaySale?cid=1957693",
+      "title": "agoda listing 21",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/DoubleDaySale?cid=1957693",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/FromAsiaToTheWorld?cid=1914475",
+      "title": "agoda listing 22",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/FromAsiaToTheWorld?cid=1914475",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/taipeinicestay?cid=1947660",
+      "title": "agoda listing 23",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/taipeinicestay?cid=1947660",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/VisitMalaysiaMY?cid=1925109",
+      "title": "agoda listing 24",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/VisitMalaysiaMY?cid=1925109",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/FeaturedProperties2026TW?cid=1925205",
+      "title": "agoda listing 25",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/FeaturedProperties2026TW?cid=1925205",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/TW_childrenday?cid=1957723",
+      "title": "agoda listing 26",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/TW_childrenday?cid=1957723",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/SuperOriginsTW?cid=1925187",
+      "title": "agoda listing 27",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/SuperOriginsTW?cid=1925187",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/SpringFestaKR?cid=1957748",
+      "title": "agoda listing 28",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/SpringFestaKR?cid=1957748",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/KoreaAdventure_KR?cid=1925218",
+      "title": "agoda listing 29",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/KoreaAdventure_KR?cid=1925218",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/HotDealKR?cid=1914441",
+      "title": "agoda listing 30",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/HotDealKR?cid=1914441",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/BusanKR?cid=1925220",
+      "title": "agoda listing 31",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/BusanKR?cid=1925220",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/EliteEscapesKA?cid=1924943",
+      "title": "agoda listing 32",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/EliteEscapesKA?cid=1924943",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/AgodaPlusExclusive?cid=1925047",
+      "title": "agoda listing 33",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/AgodaPlusExclusive?cid=1925047",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/GAsummersale2026?cid=1953996&languageid=1&origin=JP",
+      "title": "agoda listing 34",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/GAsummersale2026?cid=1953996&languageid=1&origin=JP",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/activities/detail?activityId=1489667&cid=1949833&enrichedOfferId=2712579&pax=8_1&offerOptionId=0&travelDate=2026-05-31",
+      "title": "agoda listing 35",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/activities/detail?activityId=1489667&cid=1949833&enrichedOfferId=2712579&pax=8_1&offerOptionId=0&travelDate=2026-05-31",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/promotion/redeem?cinfo=20250501_541681&returnUrl=%2F%3Fcid%3D1915785",
+      "title": "agoda listing 36",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/promotion/redeem?cinfo=20250501_541681&returnUrl=%2F%3Fcid%3D1915785",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/VNapr26upto15off?cid=1953991&languageid=1&origin=US",
+      "title": "agoda listing 37",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/VNapr26upto15off?cid=1953991&languageid=1&origin=US",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/flagship_accor?cid=1925247",
+      "title": "agoda listing 38",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/flagship_accor?cid=1925247",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/visitbusan?cid=1957716",
+      "title": "agoda listing 39",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/visitbusan?cid=1957716",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/flagship_candeo?cid=1957714",
+      "title": "agoda listing 40",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/flagship_candeo?cid=1957714",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/flagship_clermont?cid=1925154",
+      "title": "agoda listing 41",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/flagship_clermont?cid=1925154",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/flagship_bwh?cid=1957740",
+      "title": "agoda listing 42",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/flagship_bwh?cid=1957740",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/flagship_dashliving?cid=1957697",
+      "title": "agoda listing 43",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/flagship_dashliving?cid=1957697",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/ViaHotelGroupTW?cid=1957711",
+      "title": "agoda listing 44",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/ViaHotelGroupTW?cid=1957711",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "http://www.agoda.com/flagship_hoshino?cid=1925121",
+      "title": "agoda listing 45",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": null,
+      "lat": null,
+      "lng": null,
+      "url": "http://www.agoda.com/flagship_hoshino?cid=1925121",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1568627450980392,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/search?city=5085",
+      "title": "See more (Tokyo) properties",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "see more (tokyo) properties",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/search?city=5085",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.12903225806451613,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/spatiumginza-pony/hotel/tokyo-jp.html?checkIn=2026-04-29&los=1&room=1&adults=2",
+      "title": "8.7 SPATIUMGINZA PONY 4 stars out of 5 Ginza, Tokyo Per night after taxes and fees JPY 16,701",
+      "price": null,
+      "rating": 8.7,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "8.7 spatiumginza pony 4 stars out of 5 ginza, tokyo per night after taxes and fees jpy 16,701",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/spatiumginza-pony/hotel/tokyo-jp.html?checkIn=2026-04-29&los=1&room=1&adults=2",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.21875,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/siesta-hotel/hotel/tokyo-jp.html?checkIn=2026-04-29&los=1&room=1&adults=2",
+      "title": "8.4 Designers Siesta Hotel 3 stars out of 5 Akihabara, Tokyo Per night after taxes and fees JPY 6,024",
+      "price": null,
+      "rating": 8.4,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "hotel",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/siesta-hotel/hotel/tokyo-jp.html?checkIn=2026-04-29&los=1&room=1&adults=2",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.20588235294117646,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/ichigaya-103/hotel/all/tokyo-jp.html?checkIn=2026-04-29&los=1&room=1&adults=2",
+      "title": "7.8 Ichigaya Stay & Wi-Fi 1 4 stars out of 5 Shinjuku, Tokyo Per night after taxes and fees JPY 7,158",
+      "price": null,
+      "rating": 7.8,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "7.8 ichigaya stay & wi-fi 1 4 stars out of 5 shinjuku, tokyo per night after taxes and fees jpy 7,158",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/ichigaya-103/hotel/all/tokyo-jp.html?checkIn=2026-04-29&los=1&room=1&adults=2",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.22058823529411764,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/kuala-lumpur-my.html",
+      "title": "Kuala Lumpur 19,902 accommodations",
+      "price": 11022.0,
+      "rating": 2.0,
+      "reviews": 2,
+      "capacity": null,
+      "property_type": "kuala lumpur 19,902 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/kuala-lumpur-my.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.2608695652173913,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/manila-ph.html",
+      "title": "Manila 13,223 accommodations",
+      "price": 9405.0,
+      "rating": 2.0,
+      "reviews": 2,
+      "capacity": null,
+      "property_type": "manila 13,223 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/manila-ph.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.2222222222222222,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/jakarta-id.html",
+      "title": "Jakarta 14,249 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "jakarta 14,249 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/jakarta-id.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.09375,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/bangkok-th.html",
+      "title": "Bangkok 12,048 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "bangkok 12,048 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/bangkok-th.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1875,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/dubai-ae.html",
+      "title": "Dubai 19,464 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "dubai 19,464 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/dubai-ae.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1935483870967742,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/penang-my.html",
+      "title": "Penang 5,161 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "penang 5,161 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/penang-my.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1935483870967742,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/las-vegas-nv-us.html",
+      "title": "Las Vegas (NV) 1,113 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "las vegas (nv) 1,113 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/las-vegas-nv-us.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.17142857142857143,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/cebu-ph.html",
+      "title": "Cebu 5,254 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "cebu 5,254 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/cebu-ph.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.2,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/johor-bahru-my.html",
+      "title": "Johor Bahru 6,994 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "johor bahru 6,994 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/johor-bahru-my.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.08955223880597014,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/kota-kinabalu-my.html",
+      "title": "Kota Kinabalu 3,417 accommodations",
+      "price": 4221.0,
+      "rating": 2.0,
+      "reviews": 2,
+      "capacity": null,
+      "property_type": "kota kinabalu 3,417 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/kota-kinabalu-my.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.2898550724637681,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/los-angeles-ca-us.html",
+      "title": "Los Angeles (CA) 4,491 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "los angeles (ca) 4,491 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/los-angeles-ca-us.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.1111111111111111,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/malacca-my.html",
+      "title": "Malacca 5,883 accommodations",
+      "price": 4495.0,
+      "rating": 2.0,
+      "reviews": 2,
+      "capacity": null,
+      "property_type": "malacca 5,883 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/malacca-my.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.25396825396825395,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ],
+        "detail_enriched": true
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/bali-id.html",
+      "title": "Bali 32,908 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "bali 32,908 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/bali-id.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.16393442622950818,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/bandung-id.html",
+      "title": "Bandung 7,196 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "bandung 7,196 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/bandung-id.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.19047619047619047,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/new-york-ny-us.html",
+      "title": "New York (NY) 3,049 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "new york (ny) 3,049 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/new-york-ny-us.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.17391304347826086,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/dallas-tx-us.html",
+      "title": "Dallas (TX) 1,813 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "dallas (tx) 1,813 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/dallas-tx-us.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.14925373134328357,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/bangalore-in.html",
+      "title": "Bangalore 5,372 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "bangalore 5,372 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/bangalore-in.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.18461538461538463,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/singapore-sg.html",
+      "title": "Singapore 1,326 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "singapore 1,326 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/singapore-sg.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.18461538461538463,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "agoda",
+      "id": "https://www.agoda.com/city/orlando-fl-us.html",
+      "title": "Orlando (FL) 17,408 accommodations",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "orlando (fl) 17,408 accommodations",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.agoda.com/city/orlando-fl-us.html",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.17391304347826086,
+      "metadata": {
+        "sources": [
+          "agoda"
+        ]
+      }
+    },
+    {
+      "source": "trip",
+      "id": "https://www.trip.com/hotels/?locale=en-XX&curr=USD",
+      "title": "Hotels & Homes",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "hotel",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.trip.com/hotels/?locale=en-XX&curr=USD",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.08163265306122448,
+      "metadata": {
+        "sources": [
+          "trip"
+        ]
+      }
+    },
+    {
+      "source": "trip",
+      "id": "https://www.trip.com/hotels/all-cities/?locale=en-xx&curr=USD",
+      "title": "All hotels",
+      "price": null,
+      "rating": null,
+      "reviews": null,
+      "capacity": null,
+      "property_type": "hotel",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.trip.com/hotels/all-cities/?locale=en-xx&curr=USD",
+      "location": "1-1-30 Sakuragawa, Naniwa-ku, Osaka",
+      "ring": null,
+      "distance_km": null,
+      "similarity_score": 0.17777777777777778,
+      "metadata": {
+        "sources": [
+          "trip"
+        ]
+      }
+    }
+  ],
+  "line_report": "Market Snapshot (6 Guests)\nCore comps: 0 (low)\nFunctional comps: 0\nMarket comps: 1\nPriced listings usable: 21\nVacancy pressure: high\nBooking velocity: fast\nAirbnb avg: ¥43,431 (12/12 priced)\nBooking avg: ¥14,973 (4/27 priced)\nAgoda avg: ¥6,788 (5/66 priced)\nFloor: ¥22,972\nCeiling: ¥22,972\nTrend: Stable ➡️\nSuggested: ¥20,675 – ¥25,269\nConfidence: Low\nReason:\nFalling back to market floor + 1000 because comparable depth is limited. Last-minute vacancy adjustment applied."
+}

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: line-pricing-bot
+    env: docker
+    plan: starter
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: USE_LIVE_DATES
+        value: "true"
+      - key: LIVE_STAY_NIGHTS
+        value: "1"
+      - key: DEFAULT_MAX_PAGES
+        value: "2"
+      - key: HEADLESS
+        value: "true"
